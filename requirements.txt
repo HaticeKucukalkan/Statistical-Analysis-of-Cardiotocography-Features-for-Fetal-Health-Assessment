@@ -1,0 +1,11 @@
+# Tested with Python 3.12
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+MiniSom==2.3.6
+
+# Needed only to open and run the .ipynb file
+notebook
